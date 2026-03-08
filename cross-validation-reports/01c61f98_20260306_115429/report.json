@@ -1,0 +1,3204 @@
+{
+  "generated_at": "2026-03-06T14:54:57.424948+00:00",
+  "inputs": {
+    "v22_csv": "/home/s052343334/Projetos/pessoais/metas/mestrado/projetos/detectores/ts-java-detector/cross-validation-reports/01c61f98_20260306_115429/v22-results.csv",
+    "v3_csv": "/home/s052343334/Projetos/pessoais/metas/mestrado/projetos/detectores/ts-java-detector/cross-validation-reports/01c61f98_20260306_115429/v3-results.csv"
+  },
+  "alignment": {
+    "key": [
+      "project",
+      "class",
+      "method"
+    ],
+    "v22_columns": {
+      "project": "App",
+      "class": "TestClass",
+      "method": null,
+      "file": "TestFilePath"
+    },
+    "v3_columns": {
+      "project": "App",
+      "class": "TestClass",
+      "method": null,
+      "file": "TestFilePath"
+    }
+  },
+  "summary": {
+    "rows_v22": 192,
+    "rows_v3": 192,
+    "distinct_keys_v22": 191,
+    "distinct_keys_v3": 191,
+    "common_keys": 191,
+    "duplicate_keys_v22": 1,
+    "duplicate_keys_v3": 1,
+    "common_smell_columns": [
+      "AssertionRoulette",
+      "ConditionalTestLogic",
+      "ConstructorInitialization",
+      "DefaultTest",
+      "DependentTest",
+      "DuplicateAssert",
+      "EagerTest",
+      "EmptyTest",
+      "ExceptionHandling",
+      "GeneralFixture",
+      "IgnoredTest",
+      "LazyTest",
+      "MagicNumberTest",
+      "MysteryGuest",
+      "PrintStatement",
+      "RedundantAssertion",
+      "ResourceOptimism",
+      "SensitiveEquality",
+      "SleepyTest",
+      "UnknownTest",
+      "VerboseTest"
+    ],
+    "smells_only_in_v22": [],
+    "smells_only_in_v3": [],
+    "bugfix_count": 6,
+    "improvement_count": 234,
+    "regression_count": 148
+  },
+  "known_bugfix_rules": {
+    "DependentTest": {
+      "direction": [
+        0,
+        1
+      ],
+      "reason": "v2.2 has a known DependentTest detection bug; v3 may detect additional true positives."
+    },
+    "ExceptionHandling": {
+      "direction": [
+        1,
+        0
+      ],
+      "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+    },
+    "MysteryGuest": {
+      "direction": [
+        1,
+        0
+      ],
+      "reason": "v3 removed Android-specific hard-coded path heuristics, reducing false positives."
+    }
+  },
+  "divergences": {
+    "bugfix": [
+      {
+        "project": "01c61f98",
+        "class": "BooleanConsumerTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 1,
+        "v3": 0,
+        "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+      },
+      {
+        "project": "01c61f98",
+        "class": "CircuitBreakingExceptionTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 1,
+        "v3": 0,
+        "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+      },
+      {
+        "project": "01c61f98",
+        "class": "CloneFailedExceptionTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 1,
+        "v3": 0,
+        "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+      },
+      {
+        "project": "01c61f98",
+        "class": "DurationUtilsTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 1,
+        "v3": 0,
+        "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+      },
+      {
+        "project": "01c61f98",
+        "class": "FunctionsTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 1,
+        "v3": 0,
+        "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectUtilsTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 1,
+        "v3": 0,
+        "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+      }
+    ],
+    "improvement": [
+      {
+        "project": "01c61f98",
+        "class": "AbstractConcurrentInitializerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "AbstractExceptionContextTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "AnnotationUtilsTest.java",
+        "method": "",
+        "smell": "GeneralFixture",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "AnnotationUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArchUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArraySorterTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsAddTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsInsertTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsRemoveMultipleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsRemoveTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsSetTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "AtomicSafeInitializerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "BackgroundInitializerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "BasicThreadFactoryTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "BitFieldTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "BooleanConsumerTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "BooleanConsumerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "BooleanUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CalendarUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CallableBackgroundInitializerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharEncodingTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharRangeTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharSequenceUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharSetTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharSetUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CircuitBreakingExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassLoaderUtilsTest.java",
+        "method": "",
+        "smell": "MysteryGuest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassLoaderUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassPathUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassUtilsTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CloneFailedExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ComparableUtilsTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ComparableUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CompareToBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "CompositeFormatTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConcurrentUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConstantInitializerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConstructorUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConsumersTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ContextedExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ContextedRuntimeExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConversionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DateFormatUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DateUtilsFragmentTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DateUtilsRoundingTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DateUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DefaultExceptionContextTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DefaultToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DiffBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DiffResultTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DiffTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DurationFormatUtilsTest.java",
+        "method": "",
+        "smell": "RedundantAssertion",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DurationFormatUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "DurationUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EntityArraysTest.java",
+        "method": "",
+        "smell": "AssertionRoulette",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EntityArraysTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EnumUtilsTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EnumUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EqualsBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EventCountCircuitBreakerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EventListenerSupportTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "EventUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ExceptionUtilsTest.java",
+        "method": "",
+        "smell": "MysteryGuest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ExceptionUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ExtendedMessageFormatTest.java",
+        "method": "",
+        "smell": "RedundantAssertion",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ExtendedMessageFormatTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FailableFunctionsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateFormatTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParserSDFTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParserSDFTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParserTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParser_MoreOrLessTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParser_TimeZoneStrategyTest.java",
+        "method": "",
+        "smell": "ConditionalTestLogic",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParser_TimeZoneStrategyTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParser_TimeZoneStrategyTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParser_TimeZoneStrategyTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDatePrinterTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDatePrinterTimeZonesTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastTimeZoneTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FieldUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FluentBitSetTest.java",
+        "method": "",
+        "smell": "GeneralFixture",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FluentBitSetTest.java",
+        "method": "",
+        "smell": "RedundantAssertion",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FluentBitSetTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FormattableUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FractionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FunctionsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "FutureTasksTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "GmtTimeZoneTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashCodeBuilderAndEqualsBuilderTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashCodeBuilderAndEqualsBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashCodeBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "IEEE754rUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ImmutablePairTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ImmutableTripleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "InheritanceUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "IntStreamsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "IntToCharFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "Java15BugFastDateParserTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "Java15BugFastDateParserTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "JavaVersionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "JsonToStringStyleTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "JsonToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "LocaleUtilsTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "LocaleUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "LockingVisitorsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "LookupTranslatorTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MemoizerComputableTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MemoizerFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersBiConsumerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersBiFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableBiConsumerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableBiFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableSupplierTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersSupplierTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MultiBackgroundInitializerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MultiLineToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MultilineRecursiveToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableBooleanTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableByteTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableDoubleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableFloatTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableIntTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableLongTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableObjectTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutablePairTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableShortTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableTripleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NoClassNameToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NoFieldNamesToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NotImplementedExceptionTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NotImplementedExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumberUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumericEntityEscaperTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumericEntityUnescaperTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumericEntityUnescaperTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectToStringComparatorTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectsTest.java",
+        "method": "",
+        "smell": "AssertionRoulette",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectsTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectsTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectsTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "OctalUnescaperTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "PairTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "RandomStringUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "RandomUtilsTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "RandomUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "RangeTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "RecursiveToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionDiffBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderConcurrencyTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderConcurrencyTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeNullValuesTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeWithAnnotationTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderMutateInspectConcurrencyTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderSummaryTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "RegExUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "SerializationUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ShortPrefixToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "SimpleToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StandardToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StopWatchTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrBuilderAppendInsertTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrLookupTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrLookupTest.java",
+        "method": "",
+        "smell": "MysteryGuest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrLookupTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrMatcherTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrSubstitutorTest.java",
+        "method": "",
+        "smell": "MysteryGuest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrSubstitutorTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrTokenizerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StreamsTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StreamsTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StreamsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringEscapeUtilsTest.java",
+        "method": "",
+        "smell": "MysteryGuest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringEscapeUtilsTest.java",
+        "method": "",
+        "smell": "ResourceOptimism",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringEscapeUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsContainsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsEmptyBlankTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsEqualsIndexOfTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsIsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsStartsEndsWithTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsSubstringTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsTrimStripTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsValueOfTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "SuppliersTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "SystemUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ThreadUtilsTest.java",
+        "method": "",
+        "smell": "SleepyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ThreadUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ThresholdCircuitBreakerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TimedSemaphoreTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToBooleanBiFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringBuilderTest.java",
+        "method": "",
+        "smell": "ExceptionHandling",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringBuilderTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringStyleConcurrencyTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringStyleConcurrencyTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringStyleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TriConsumerTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TriConsumerTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TriConsumerTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TriFunctionTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TriFunctionTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TriFunctionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TripleTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TypeLiteralTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TypeLiteralTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "TypeUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedExecutionExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedFutureTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedIllegalAccessExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedInterruptedExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedReflectiveOperationExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedTimeoutExceptionTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UnicodeEscaperTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UnicodeUnescaperTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "UnicodeUnpairedSurrogateRemoverTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ValidateTest.java",
+        "method": "",
+        "smell": "AssertionRoulette",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ValidateTest.java",
+        "method": "",
+        "smell": "LazyTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ValidateTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ValidateTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "ValidateTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "WeekYearTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "01c61f98",
+        "class": "WordUtilsTest.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      }
+    ],
+    "regression": [
+      {
+        "project": "01c61f98",
+        "class": "AbstractConcurrentInitializerTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "AnnotationUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "AnnotationUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArchUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArchUtilsTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArraySorterTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArraySorterTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsSetTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ArrayUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "BackgroundInitializerTest.java",
+        "method": "",
+        "smell": "AssertionRoulette",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "BackgroundInitializerTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "BackgroundInitializerTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "BooleanConsumerTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "BooleanUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharEncodingTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharEncodingTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharSequenceUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharSequenceUtilsTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharSequenceUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharSetUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CharUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CircuitBreakingExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassLoaderUtilsTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassLoaderUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ClassUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CloneFailedExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ComparableUtilsTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CompareToBuilderTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "CompositeFormatTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConcurrentUtilsTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConstructorUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConstructorUtilsTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConsumersTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ConsumersTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ContextedExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ContextedRuntimeExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "DateFormatUtilsTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "DateFormatUtilsTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "DateUtilsRoundingTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "DefaultExceptionContextTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "DiffTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "DurationFormatUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "EnumUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "EqualsBuilderTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ExtendedMessageFormatTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ExtendedMessageFormatTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FailableFunctionsTest.java",
+        "method": "",
+        "smell": "ConditionalTestLogic",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FailableFunctionsTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateFormatTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParserSDFTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParserTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParserTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDateParser_TimeZoneStrategyTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDatePrinterTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FastDatePrinterTimeZonesTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FieldUtilsTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FunctionsTest.java",
+        "method": "",
+        "smell": "ConditionalTestLogic",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FunctionsTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "FutureTasksTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "GmtTimeZoneTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashCodeBuilderAndEqualsBuilderTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashCodeBuilderAndEqualsBuilderTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashSetvBitSetTest.java",
+        "method": "",
+        "smell": "ConditionalTestLogic",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashSetvBitSetTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "HashSetvBitSetTest.java",
+        "method": "",
+        "smell": "UnknownTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "InheritanceUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "IntStreamsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "Java15BugFastDateParserTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "Java15BugFastDateParserTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "JavaVersionTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "JavaVersionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "LockingVisitorsTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MemoizerComputableTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MemoizerComputableTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MemoizerFunctionTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MemoizerFunctionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersBiConsumerTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersBiConsumerTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersBiFunctionTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableBiConsumerTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableBiConsumerTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableBiFunctionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableBiFunctionTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableFunctionTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableSupplierTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFailableSupplierTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersFunctionTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersSupplierTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodInvokersSupplierTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MethodUtilsTest.java",
+        "method": "",
+        "smell": "EmptyTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MultiBackgroundInitializerTest.java",
+        "method": "",
+        "smell": "AssertionRoulette",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MultiBackgroundInitializerTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MultilineRecursiveToStringStyleTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MultilineRecursiveToStringStyleTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "MutableIntTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "NotImplementedExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "NotImplementedExceptionTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumberUtilsTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumericEntityEscaperTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumericEntityUnescaperTest.java",
+        "method": "",
+        "smell": "AssertionRoulette",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumericEntityUnescaperTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "NumericEntityUnescaperTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ObjectsTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "OctalUnescaperTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderConcurrencyTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderConcurrencyTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeNullValuesTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeNullValuesTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeWithAnnotationTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderExcludeWithAnnotationTest.java",
+        "method": "",
+        "smell": "SensitiveEquality",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderMutateInspectConcurrencyTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderSummaryTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ReflectionToStringBuilderTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "RegExUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "RegExUtilsTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrLookupTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StrTokenizerTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringEscapeUtilsTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringEscapeUtilsTest.java",
+        "method": "",
+        "smell": "RedundantAssertion",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsEmptyBlankTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsEqualsIndexOfTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsIsTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsStartsEndsWithTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsTest.java",
+        "method": "",
+        "smell": "RedundantAssertion",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsTrimStripTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "StringUtilsValueOfTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "SuppliersTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "SuppliersTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "SystemUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "TimedSemaphoreTest.java",
+        "method": "",
+        "smell": "DuplicateAssert",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringStyleConcurrencyTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringStyleConcurrencyTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "ToStringStyleTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "TypeLiteralTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "TypeUtilsTest.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedExecutionExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedIllegalAccessExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedInterruptedExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedReflectiveOperationExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UncheckedTimeoutExceptionTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UnicodeEscaperTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UnicodeUnescaperTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "UnicodeUnpairedSurrogateRemoverTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "WeekYearTest.java",
+        "method": "",
+        "smell": "MagicNumberTest",
+        "v22": 1,
+        "v3": 0
+      },
+      {
+        "project": "01c61f98",
+        "class": "WordUtilsTest.java",
+        "method": "",
+        "smell": "EagerTest",
+        "v22": 1,
+        "v3": 0
+      }
+    ]
+  }
+}

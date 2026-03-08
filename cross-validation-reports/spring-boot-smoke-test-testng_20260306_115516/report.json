@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-03-06T14:55:18.357976+00:00",
+  "inputs": {
+    "v22_csv": "/home/s052343334/Projetos/pessoais/metas/mestrado/projetos/detectores/ts-java-detector/cross-validation-reports/spring-boot-smoke-test-testng_20260306_115516/v22-results.csv",
+    "v3_csv": "/home/s052343334/Projetos/pessoais/metas/mestrado/projetos/detectores/ts-java-detector/cross-validation-reports/spring-boot-smoke-test-testng_20260306_115516/v3-results.csv"
+  },
+  "alignment": {
+    "key": [
+      "project",
+      "class",
+      "method"
+    ],
+    "v22_columns": {
+      "project": "App",
+      "class": "TestClass",
+      "method": null,
+      "file": "TestFilePath"
+    },
+    "v3_columns": {
+      "project": "App",
+      "class": "TestClass",
+      "method": null,
+      "file": "TestFilePath"
+    }
+  },
+  "summary": {
+    "rows_v22": 1,
+    "rows_v3": 1,
+    "distinct_keys_v22": 1,
+    "distinct_keys_v3": 1,
+    "common_keys": 1,
+    "duplicate_keys_v22": 0,
+    "duplicate_keys_v3": 0,
+    "common_smell_columns": [
+      "AssertionRoulette",
+      "ConditionalTestLogic",
+      "ConstructorInitialization",
+      "DefaultTest",
+      "DependentTest",
+      "DuplicateAssert",
+      "EagerTest",
+      "EmptyTest",
+      "ExceptionHandling",
+      "GeneralFixture",
+      "IgnoredTest",
+      "LazyTest",
+      "MagicNumberTest",
+      "MysteryGuest",
+      "PrintStatement",
+      "RedundantAssertion",
+      "ResourceOptimism",
+      "SensitiveEquality",
+      "SleepyTest",
+      "UnknownTest",
+      "VerboseTest"
+    ],
+    "smells_only_in_v22": [],
+    "smells_only_in_v3": [],
+    "bugfix_count": 0,
+    "improvement_count": 2,
+    "regression_count": 1
+  },
+  "known_bugfix_rules": {
+    "DependentTest": {
+      "direction": [
+        0,
+        1
+      ],
+      "reason": "v2.2 has a known DependentTest detection bug; v3 may detect additional true positives."
+    },
+    "ExceptionHandling": {
+      "direction": [
+        1,
+        0
+      ],
+      "reason": "v3 no longer flags JUnit5 assertThrows usage as smell (expected behavior fix)."
+    },
+    "MysteryGuest": {
+      "direction": [
+        1,
+        0
+      ],
+      "reason": "v3 removed Android-specific hard-coded path heuristics, reducing false positives."
+    }
+  },
+  "divergences": {
+    "bugfix": [],
+    "improvement": [
+      {
+        "project": "spring-boot-smoke-test-testng",
+        "class": "SampleTestNGApplicationTests.java",
+        "method": "",
+        "smell": "AssertionRoulette",
+        "v22": 0,
+        "v3": 1
+      },
+      {
+        "project": "spring-boot-smoke-test-testng",
+        "class": "SampleTestNGApplicationTests.java",
+        "method": "",
+        "smell": "VerboseTest",
+        "v22": 0,
+        "v3": 1
+      }
+    ],
+    "regression": [
+      {
+        "project": "spring-boot-smoke-test-testng",
+        "class": "SampleTestNGApplicationTests.java",
+        "method": "",
+        "smell": "IgnoredTest",
+        "v22": 1,
+        "v3": 0
+      }
+    ]
+  }
+}

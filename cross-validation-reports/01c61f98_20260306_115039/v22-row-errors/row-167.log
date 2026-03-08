@@ -1,0 +1,13 @@
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Exception in thread "main" java.lang.NullPointerException: it must not be null
+	at detection.Detection.detectSmells(Detection.kt:23)
+	at testsmell.DetectorRunner.run(Runner.kt:46)
+	at com.github.ajalt.clikt.parsers.Parser.parse(Parser.kt:170)
+	at com.github.ajalt.clikt.parsers.Parser.parse(Parser.kt:16)
+	at com.github.ajalt.clikt.core.CliktCommand.parse(CliktCommand.kt:258)
+	at com.github.ajalt.clikt.core.CliktCommand.parse$default(CliktCommand.kt:255)
+	at com.github.ajalt.clikt.core.CliktCommand.main(CliktCommand.kt:273)
+	at com.github.ajalt.clikt.core.CliktCommand.main(CliktCommand.kt:298)
+	at testsmell.RunnerKt.main(Runner.kt:64)

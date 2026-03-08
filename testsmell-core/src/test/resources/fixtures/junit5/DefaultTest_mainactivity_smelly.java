@@ -1,0 +1,5 @@
+class MainActivityTest {
+
+    void helperOnly() {
+    }
+}
